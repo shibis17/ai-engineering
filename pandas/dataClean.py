@@ -9,8 +9,6 @@ messy_df = messy_df.drop_duplicates()
 messy_df = messy_df.dropna()
 messy_df = messy_df.sort_index()
 
-clean_df = clean_df.loc[messy_df.index]
-
 #cleaning the name series
 messy_df["name"] = messy_df["name"].str.strip()
 
